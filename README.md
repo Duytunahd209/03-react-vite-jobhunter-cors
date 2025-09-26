@@ -30,4 +30,4 @@ Cách chạy tại chế độ production:
 2. cài đặt thư viện: npm i
 3. Update file .env.production (nếu cần thiết)
 4. Build dự án: npm run build
-5. Chạy dự án: npm run preview# 03-react-vite-jobhunter-cors
+5. Chạy dự án: npm run preview
